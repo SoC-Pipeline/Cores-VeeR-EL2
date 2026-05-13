@@ -1,9 +1,9 @@
 [submodule "third-party/picolibc"]
 	path = third_party/picolibc
-	url = https://github.com/picolibc/picolibc
+	url = git@gitee.com:embedded-lib/picolibc.git
 [submodule "third_party/riscv-dv"]
 	path = third_party/riscv-dv
-	url = https://github.com/chipsalliance/riscv-dv
+	url = git@github.com:chipsalliance/riscv-dv
 [submodule "third_party/cocotb"]
 	path = third_party/cocotb
-	url = https://github.com/cocotb/cocotb
+	url = git@github.com:cocotb/cocotb

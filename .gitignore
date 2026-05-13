@@ -25,3 +25,6 @@ tools/renode/build
 tools/renode/*.elf
 tools/renode/.venv
 docs/build
+run_hello_world_axi
+run_hello_world_axi_debug
+.venv/

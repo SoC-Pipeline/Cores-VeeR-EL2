@@ -1,4 +1,5 @@
 GCC_PREFIX    ?= riscv64-unknown-elf
+PICOLIBC_MULTILIB ?= rv32imc/ilp32
 MAKEFILE_PATH  = $(shell dirname $(realpath $(firstword $(MAKEFILE_LIST))))
 PICOLIBC_PATH  = $(abspath $(MAKEFILE_PATH)/../third_party/picolibc)
 BUILD_PATH     = $(PICOLIBC_PATH)/build
@@ -43,7 +44,7 @@ $(INSTALL_PATH)/picolibc.specs: $(BUILD_PATH)/cross.txt | $(BUILD_PATH)
 
 	cd $(PICOLIBC_PATH) && meson $(BUILD_PATH) \
 		-Dmultilib=true \
-		-Dmultilib-list=rv32imc/ilp32 \
+		-Dmultilib-list=$(PICOLIBC_MULTILIB) \
 		-Dpicocrt=false \
 		-Datomic-ungetc=false \
 		-Dthread-local-storage=false \
